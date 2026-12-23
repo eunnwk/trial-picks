@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://eunnwk.github.io/trial-picks/sitemap.xml
